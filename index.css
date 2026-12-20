@@ -1,0 +1,369 @@
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+}
+
+body {
+    background: black;
+    font-family: sans-serif;
+}
+
+.mainnavbar {
+    width: 100%;
+    min-height: 100vh;
+
+    background-image:
+        linear-gradient(to bottom, rgba(0, 0, 0, 0.8), transparent 70%),
+        linear-gradient(to top, rgba(0, 0, 0, 0.9), transparent 30%),
+        linear-gradient(to right, rgba(0, 0, 0, 0.6), transparent 30%),
+        linear-gradient(to left, rgba(0, 0, 0, 0.6), transparent 30%),
+        url("netflix main cover.jpg");
+    background-size: cover;
+    background-position: center;
+    background-repeat: no-repeat;
+
+}
+
+.mainnavbar {
+    display: block;
+    width: 100%;
+    min-height: 100vh;
+
+    background-image: linear-gradient(rgba(0, 0, 0, 0.717),
+            rgba(0, 0, 0, 0.717)), url("netflix main cover.jpg");
+
+    background-size: cover;
+    background-position: center;
+    background-repeat: no-repeat;
+}
+
+.navbar {
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+
+    width: 100%;
+    height: 90px;
+    padding: 0 10%;
+}
+
+
+
+
+
+.logo {
+    background-image: url("logo.svg");
+    background-size: contain;
+    background-repeat: no-repeat;
+    background-position: center;
+
+    height: 40px;
+    width: 150px;
+    cursor: pointer;
+}
+
+.language {
+    display: flex;
+    align-items: center;
+    gap: 15px;
+}
+
+.language:hover {
+    transform: none;
+}
+
+.language select {
+    padding: 8px 25px;
+    background: transparent;
+    color: white;
+    border: 1px solid white;
+    border-radius: 5px;
+    font-size: 15px;
+    cursor: pointer;
+}
+
+.language option {
+    background: black;
+    color: white;
+}
+
+.signin {
+    background-color: #e50914;
+    color: white;
+    border: none;
+    padding: 10px 12px;
+    border-radius: 5px;
+    font-size: 15px;
+    font-weight: bold;
+    cursor: pointer;
+
+}
+
+.signin:hover {
+    background-color: #b32e35;
+    transition-delay: 20ms;
+}
+
+.center-part {
+    height: 500px;
+    width: 500px;
+    /* background-color: blue; */
+    display: flex;
+    flex-direction: row;
+    width: 100%;
+    margin-left: auto;
+    margin-right: auto;
+    align-self: center;
+    box-sizing: border-box;
+    justify-content: center;
+    justify-content: center;
+    align-items: center;
+    margin-top: 40px;
+}
+
+.center-intro {
+    color: white;
+    font-weight: 600;
+    font-size: 27px;
+    font-family: sans-serif;
+    text-align: center;
+
+}
+
+.center-intro2 {
+    color: white;
+    text-align: center;
+    font-family: sans-serif;
+}
+
+.email-box {
+    height: 55px;
+    width: 370px;
+    background-color: #000000cb;
+    border: 1px solid white;
+    border-radius: 5px;
+    color: white;
+    padding: 10px 15px;
+    font-size: 18px;
+}
+
+.email-box::placeholder {
+    color: white;
+    font-weight: 300;
+    font-size: 16px;
+}
+
+.email-box:-webkit-autofill,
+.email-box:-webkit-autofill:hover,
+.email-box:-webkit-autofill:focus,
+.email-box:-webkit-autofill:active {
+    -webkit-box-shadow: 0 0 0 1000px #000 inset !important;
+    -webkit-text-fill-color: white !important;
+    caret-color: white;
+}
+
+.email-box:focus {
+    background-color: #000;
+    outline: none;
+    color: white;
+}
+
+.email-box:not(:placeholder-shown) {
+    background-color: black;
+}
+
+.box20 {
+    background-color: #e50914;
+    height: 55px;
+    width: 200px;
+    text-align: center;
+    padding-top: 12.5px;
+    border-radius: 5%;
+    cursor: pointer;
+}
+
+.box20:hover {
+    background-color: #b32e35;
+    transition-delay: 20ms;
+}
+
+.center-intro20 {
+    display: flex;
+    gap: 15px;
+    width: auto;
+}
+
+
+.trending {
+    position: relative;
+    background: black;
+    min-height: 400px;
+    padding: 70px 10%;
+}
+
+/* Curved border */
+.trending::before {
+    content: "";
+    position: absolute;
+
+    top: -65px;
+    left: -5%;
+
+    width: 110%;
+    height: px;
+
+    border-top: 4px solid #d41472;
+    border-radius: 50% 50% 0 0;
+
+    box-shadow: 0 -10px 30px rgba(40, 60, 255, 0.5);
+}
+
+.content {
+    background-color: black;
+    margin-left: 138px;
+    margin-right: 158px;
+}
+
+.trending h2 {
+    color: white;
+    font-size: 28px;
+}
+
+.curve {
+    width: auto;
+    height: 130px;
+    background-color: #000;
+
+}
+
+.trendingNow {
+    /* max-width: 200px; */
+    display: flex;
+    height: 370px;
+
+
+
+    justify-content: left;
+    gap: 30px;
+    overflow-x: scroll;
+    overflow-y: hidden;
+    position: relative;
+    background-color: black;
+}
+
+.trendingSection {
+    padding: 0 10%;
+    overflow: hidden;
+}
+
+.trendingNow::-webkit-scrollbar {
+    display: none;
+}
+
+/* Firefox */
+.trendingNow {
+    scrollbar-width: none;
+}
+
+.movie {
+    flex-shrink: 0;
+}
+
+.movie img {
+    display: block;
+    width: 225px;
+    height: 340px;
+    object-fit: contain;
+
+    padding-top: 50px;
+}
+
+.movie:hover {
+    transform: scale(1.08);
+    transition-delay: 10ms;
+}
+
+.movie {
+    position: relative;
+    flex-shrink: 0;
+}
+
+.movie h1 {
+    position: absolute;
+    bottom: 10px;
+    left: -15px;
+    font-size: 100px;
+    font-weight: 900;
+    color: black;
+    -webkit-text-stroke: 2px white;
+    z-index: 2;
+}
+
+.trend {
+    background-color: black;
+}
+
+.Morereasonstojoin {
+    height: 1000px;
+    background-color: black;
+}
+
+.heading {
+    color: white;
+    font-family: 'Lucida Sans', 'Lucida Sans Regular', 'Lucida Grande', 'Lucida Sans Unicode', Geneva, Verdana, sans-serif;
+    margin-left: -10px;
+}
+
+.container {
+    display: flex;
+    gap: 27px;
+    justify-content: center;
+    padding-top: 20px;
+}
+
+
+.box {
+    background: linear-gradient(135deg,
+            #1B2248 0%,
+            #1C1E3D 35%,
+            #1C182E 65%,
+            #200E19 100%);
+
+    border-radius: 10px;
+
+    height: 290px;
+    color: white;
+    width: 285px;
+
+}
+
+.box h3 {
+    color: #fefdfd;
+    font-size: 22px;
+    margin-top: 25px;
+    margin-left: 25px;
+
+
+}
+
+.box p {
+    margin-top: 20px;
+    margin-left: 25px;
+    color: rgb(163, 152, 131);
+    font-size: 17px;
+}
+
+.material-symbols-outlined {
+    font-family: 'Material Symbols Outlined';
+    font-size: 85px !important;
+    font-weight: normal;
+    font-style: normal;
+    display: inline-block;
+    line-height: 1;
+    padding-left: 180px;
+    padding-top: 40px;
+    opacity: 0.7;
+    border: 2px;
+    border-color: pink;
+}
